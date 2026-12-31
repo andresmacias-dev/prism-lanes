@@ -1,6 +1,6 @@
 # Prism Lanes
 
-[Live demo](https://grimsyntaxcloud.github.io/prism-lanes/)
+[Live demo](https://andresmacias-dev.github.io/prism-lanes/)
 
 A fictional bowling venue with an After Dark visual identity: neon colors, bold typography, and an interactive 3D bowling lane. Originally Rainbow Bowling, a coursework concept credited to Andres M. and Dan S. The original WordPress experiments remain in `rainbow-bowling/` and `rainbow-bowling-static/`.
 
